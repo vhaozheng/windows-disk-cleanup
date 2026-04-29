@@ -1,0 +1,7 @@
+interface:
+  display_name: "Windows Disk Cleanup"
+  short_description: "Analyze Windows disk growth and cleanup targets"
+  default_prompt: "Use $windows-disk-cleanup to inspect my C: drive growth, identify low-risk cleanup candidates, and suggest safe migration destinations."
+
+policy:
+  allow_implicit_invocation: true

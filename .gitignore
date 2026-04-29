@@ -1,0 +1,16 @@
+# Temporary scan outputs
+*.json
+*.log
+*.tmp
+
+# Python caches if local tooling is used
+__pycache__/
+*.pyc
+
+# PowerShell editor artifacts
+*.psd1
+*.psm1~
+
+# Migration test leftovers
+.skill-test-*
+restore*.md
